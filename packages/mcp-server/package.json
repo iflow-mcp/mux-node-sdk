@@ -1,5 +1,5 @@
 {
-  "name": "@mux/mcp",
+  "name": "@iflow-mcp/mcp",
   "version": "12.8.1",
   "description": "The official MCP Server for the Mux API",
   "author": "Mux <devex@mux.com>",
